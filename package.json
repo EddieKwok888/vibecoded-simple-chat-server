@@ -1,0 +1,16 @@
+{
+  "name": "simple-chat-server",
+  "version": "1.0.0",
+  "description": "Simple 1-to-1 direct chat server with nickname login and MongoDB persistence",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.2.1",
+    "socket.io": "^4.7.4"
+  }
+}
